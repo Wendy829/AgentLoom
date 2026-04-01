@@ -29,6 +29,28 @@
 - 上传一张图 → 生成匹配情绪的配乐 + 同步灯光
 - 拖入一段歌 → 节拍对齐的灯光节目，导出 Hue/WLED 预设
 
+## 技术栈与简历建议
+
+### 这个项目用的什么技术栈？
+
+- **后端与编排**：Python、Streamlit、FastAPI、LangGraph/LangChain
+- **前端**：React + TypeScript + Tailwind（可选）
+- **AI 能力**：OpenAI/Claude/本地模型（Llama/DeepSeek）、Stable Diffusion、MusicGen、Whisper/TTS
+- **多媒体处理**：Pillow、OpenCV、librosa、moviepy
+- **设备与系统**：Philips Hue、WLED、GPIO/USB（树莓派/Arduino）
+- **工程化**：pytest、black、flake8、mypy、bandit、GitHub Actions、Docker、MkDocs
+
+### 作为 Agent 项目放在简历里合适吗？
+
+合适，尤其适合投递 **AI Agent、多模态应用、智能体工程、AI 全栈** 相关岗位。这个项目能同时体现：
+
+- **Agent 设计能力**：多 Agent 编排、任务拆解、记忆与反馈闭环
+- **多模态落地能力**：文本到图片/音乐/灯光/视频的完整链路
+- **工程交付能力**：测试、静态检查、CI/CD、容器化与文档化
+- **软硬件结合能力**：不止是纯模型调用，还能联动真实设备
+
+简历中建议写成“**可演示、可部署、可扩展**”的项目，并附上你负责的模块与可量化结果（例如延迟优化、成功率、生成质量或设备联动稳定性）。
+
 ## 快速开始
 
 ### Windows（PowerShell）
